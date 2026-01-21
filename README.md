@@ -6,12 +6,11 @@ This project is an end-to-end data analysis solution designed to identify the ro
 ![Main Dashboard Preview](assets/dashboard_main.png)
 
 ## 🔗 Connect with Me
-- **LinkedIn:** [Insert Your LinkedIn Profile Link Here]
-- **Portfolio:** [Insert Link to other GitHub Repos]
+- **LinkedIn:** [https://www.linkedin.com/in/seunfunmimichaelanalyst]
 
 ## 🛠️ The Tech Stack
-- **SQL (SSMS):** Advanced querying for Exploratory Data Analysis (EDA).
 - **Excel:** Data cleaning and initial dataset inspection.
+- **SQL (SSMS):** Advanced querying for Exploratory Data Analysis (EDA).
 - **Power BI:** Interactive data visualization and DAX measures.
 
 ## 📊 Business Key Performance Indicators (KPIs)
@@ -23,7 +22,13 @@ This project is an end-to-end data analysis solution designed to identify the ro
 
 ## 🚀 The Data Pipeline
 
-### 1. Exploratory Data Analysis (SQL)
+### 1. Data Cleaning & Preparation (Excel)
+Used Excel to inspect the raw data structure and ensure data types were consistent for Power BI integration.
+
+![Excel Data View](assets/excel_data.png)
+
+
+### 2. Exploratory Data Analysis (SQL)
 Before visualizing, I used SQL Server to perform deep-dive analysis on the raw data. I wrote complex queries to calculate attrition rates across different job roles and marital statuses.
 
 **SQL Logic Sample:**
@@ -33,10 +38,6 @@ Before visualizing, I used SQL Server to perform deep-dive analysis on the raw d
 ![SQL Query 2](assets/sql_query_2.png)
 *Snippet analyzing the impact of Marital Status on employee turnover.*
 
-### 2. Data Cleaning & Preparation (Excel)
-Used Excel to inspect the raw data structure and ensure data types were consistent for Power BI integration.
-
-![Excel Data View](assets/excel_data.png)
 
 ### 3. Data Visualization (Power BI)
 I built a high-fidelity interactive dashboard to communicate findings to HR stakeholders.
